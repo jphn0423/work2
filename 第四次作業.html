@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<body>
+
+<h1>按一下就可以改變字體大小</h1>
+<p id="demo">東大（國立臺東大學）課堂退選要點主要為：在「網路加退選」期間內，可直接透過線上系統進行退選；若已過加退選期間，則可能需要提出「特殊個案人工加退選申請」，並經由開課單位主管核章後才能辦理，且退選結果會影響成績單註記。退選時應注意各時段的選課限制與暫停時段，若因超選學分等問題未在加退選截止日前修正，將由註課組進行強制處理。 </p>
+
+<button type="button" onclick="toggleFont()">點</button>
+
+<script>
+function toggleFont() {
+  const demo = document.querySelector('#demo');
+
+  if (demo.style.fontSize === '35px') {
+    demo.style.fontSize = ''
+  } else {
+    demo.style.fontSize = '35px'
+  }
+}
+</script>
+
+</body>
+</html>
